@@ -2,6 +2,7 @@ How crops grow, when to plant, harvest and quality, and every crop in detail.
 
 - [How Crops Grow](How-Crops-Grow)
 - [Planting Calendar](Planting-Calendar)
+- [Reading Your Crops](Reading-Your-Crops)
 - [Harvest & Quality](Harvest-and-Quality)
 - [Common Wheat](Common-Wheat)
 - [Durum Wheat](Durum-Wheat)
@@ -22,6 +23,7 @@ How crops grow, when to plant, harvest and quality, and every crop in detail.
 - [Potato](Potato)
 - [Carrot](Carrot)
 - [Beetroot](Beetroot)
+- [Radish](Radish)
 - [Sugar Beet](Sugar-Beet)
 - [Onion](Onion)
 - [Garlic](Garlic)

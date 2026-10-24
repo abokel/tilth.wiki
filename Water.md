@@ -1,5 +1,5 @@
-Finite water, irrigation, the water table, ponds and evaporation.
+Irrigation, the water table, ponds, and optional finite water.
 
-- [Finite Water](Finite-Water)
+- [Ponds & Finite Water](Ponds-and-Finite-Water)
 - [Irrigation & Water Table](Irrigation-and-Water-Table)
 - [Drought & Waterlogging](Drought-and-Waterlogging)

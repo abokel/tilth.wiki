@@ -14,6 +14,7 @@
 - Lentil
 - Lettuce
 - Oats
+- Radish
 - Red Clover
 - Rye
 - Sugar Beet

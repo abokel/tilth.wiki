@@ -4,6 +4,7 @@
 - [What Tilth Changes](What-Tilth-Changes)
 - [Your First Field](Your-First-Field)
 - [Calendar & Seasons](Calendar-and-Seasons)
+- [Field Instruments](Field-Instruments)
 - [Tools of the Trade](Tools-of-the-Trade)
 
 **[Soils](Soils)**
@@ -11,6 +12,8 @@
 - [Horizons & Profiles](Horizons-and-Profiles)
 - [The Catena](The-Catena)
 - [Living Soil](Living-Soil)
+- [The Soil Lab](The-Soil-Lab)
+- [Surveying a Whole Plot](Surveying-a-Whole-Plot)
 - [Reading a Soil Test](Reading-a-Soil-Test)
 
 **[Fertility](Fertility)**
@@ -21,13 +24,14 @@
 - [Crop Rotation](Crop-Rotation)
 
 **[Water](Water)**
-- [Finite Water](Finite-Water)
+- [Ponds & Finite Water](Ponds-and-Finite-Water)
 - [Irrigation & Water Table](Irrigation-and-Water-Table)
 - [Drought & Waterlogging](Drought-and-Waterlogging)
 
 **[Crops](Crops)**
 - [How Crops Grow](How-Crops-Grow)
 - [Planting Calendar](Planting-Calendar)
+- [Reading Your Crops](Reading-Your-Crops)
 - [Harvest & Quality](Harvest-and-Quality)
 - [Common Wheat](Common-Wheat)
 - [Durum Wheat](Durum-Wheat)
@@ -48,6 +52,7 @@
 - [Potato](Potato)
 - [Carrot](Carrot)
 - [Beetroot](Beetroot)
+- [Radish](Radish)
 - [Sugar Beet](Sugar-Beet)
 - [Onion](Onion)
 - [Garlic](Garlic)
@@ -61,6 +66,7 @@
 **[Tillage](Tillage)**
 - [Hoe & Ard](Hoe-and-Ard)
 - [The Moldboard Plough](The-Moldboard-Plough)
+- [Fertilizer Spreader](Fertilizer-Spreader)
 - [Compaction & Wet Clay](Compaction-and-Wet-Clay)
 
 **[Food & Diet](Food-and-Diet)**
@@ -106,6 +112,11 @@
 - [Wheat Stem Rust](Wheat-Stem-Rust)
 - [White Mold](White-Mold)
 - [Wireworms](Wireworms)
+
+**[Livestock](Livestock)**
+- [Animal Condition](Animal-Condition)
+- [Milk, Eggs & Meat](Milk-Eggs-and-Meat)
+- [Sexes & Breeding](Sexes-and-Breeding)
 
 **[Commands & Config](Commands-and-Config)**
 - [Commands](Commands)
