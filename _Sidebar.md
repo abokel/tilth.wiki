@@ -33,6 +33,8 @@
 - [Planting Calendar](Planting-Calendar)
 - [Reading Your Crops](Reading-Your-Crops)
 - [Harvest & Quality](Harvest-and-Quality)
+- [Cultivars & Seed Saving](Cultivars-and-Seed-Saving)
+- [Drying & Storing Grain](Drying-and-Storing-Grain)
 - [Common Wheat](Common-Wheat)
 - [Durum Wheat](Durum-Wheat)
 - [Barley](Barley)
@@ -67,6 +69,7 @@
 - [Hoe & Ard](Hoe-and-Ard)
 - [The Moldboard Plough](The-Moldboard-Plough)
 - [Fertilizer Spreader](Fertilizer-Spreader)
+- [Farm Wagon](Farm-Wagon)
 - [Compaction & Wet Clay](Compaction-and-Wet-Clay)
 
 **[Food & Diet](Food-and-Diet)**
@@ -117,6 +120,8 @@
 - [Animal Condition](Animal-Condition)
 - [Milk, Eggs & Meat](Milk-Eggs-and-Meat)
 - [Sexes & Breeding](Sexes-and-Breeding)
+- [Breeds](Breeds)
+- [Pasture & Animal Health](Pasture-and-Animal-Health)
 
 **[Commands & Config](Commands-and-Config)**
 - [Commands](Commands)

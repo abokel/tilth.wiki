@@ -4,6 +4,8 @@ How crops grow, when to plant, harvest and quality, and every crop in detail.
 - [Planting Calendar](Planting-Calendar)
 - [Reading Your Crops](Reading-Your-Crops)
 - [Harvest & Quality](Harvest-and-Quality)
+- [Cultivars & Seed Saving](Cultivars-and-Seed-Saving)
+- [Drying & Storing Grain](Drying-and-Storing-Grain)
 - [Common Wheat](Common-Wheat)
 - [Durum Wheat](Durum-Wheat)
 - [Barley](Barley)
