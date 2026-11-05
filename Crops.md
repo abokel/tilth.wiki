@@ -5,6 +5,8 @@ How crops grow, when to plant, harvest and quality, and every crop in detail.
 - [Reading Your Crops](Reading-Your-Crops)
 - [Harvest & Quality](Harvest-and-Quality)
 - [Cultivars & Seed Saving](Cultivars-and-Seed-Saving)
+- [Gene Splicing & the Incubator](Gene-Splicing-and-the-Incubator)
+- [Weeds, Glass & Green Manure](Weeds-Glass-and-Green-Manure)
 - [Drying & Storing Grain](Drying-and-Storing-Grain)
 - [Common Wheat](Common-Wheat)
 - [Durum Wheat](Durum-Wheat)
